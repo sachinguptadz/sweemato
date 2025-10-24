@@ -1,0 +1,35 @@
+{
+    "name": "sweemato",
+    "short_name": "sweemato",
+    "start_url": ".",
+    "display": "standalone",
+    "background_color": "#0175C2",
+    "theme_color": "#0175C2",
+    "description": "Sweemato is your all-in-one online food and grocery delivery app designed to make daily shopping effortless. With Sweemato, users can easily order food from their favorite restaurants or get fresh groceries, fruits, vegetables, and essentials delivered right to their doorstep. The app provides a smooth and fast experience with real-time order tracking, secure payments, and a modern, user-friendly design. Whether it’s a quick meal, daily groceries, or household needs, Sweemato connects you with trusted local stores and restaurants—saving time and bringing convenience straight to your home.",
+    "orientation": "portrait-primary",
+    "prefer_related_applications": false,
+    "icons": [
+        {
+            "src": "icons/Icon-192.png",
+            "sizes": "192x192",
+            "type": "image/png"
+        },
+        {
+            "src": "icons/Icon-512.png",
+            "sizes": "512x512",
+            "type": "image/png"
+        },
+        {
+            "src": "icons/Icon-maskable-192.png",
+            "sizes": "192x192",
+            "type": "image/png",
+            "purpose": "maskable"
+        },
+        {
+            "src": "icons/Icon-maskable-512.png",
+            "sizes": "512x512",
+            "type": "image/png",
+            "purpose": "maskable"
+        }
+    ]
+}
